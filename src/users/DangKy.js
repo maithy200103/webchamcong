@@ -110,6 +110,35 @@ function DangKy() {
     setDays(newDays);
   }, [currentMonth, currentYear]);
 
+
+
+
+
+  
+  useEffect(() => {
+    const fetchUserData = async () => {
+      try {
+        const localUser = JSON.parse(localStorage.getItem('user'));
+        if (!localUser || !localUser.id_user) return;
+  
+        const response = await fetch(`http://localhost:3001/api/employee/${localUser.id_user}`);
+        const data = await response.json();
+  
+        if (response.ok) {
+          setUserData(data);
+        } else {
+          console.error(data.message || 'Lỗi khi lấy thông tin nhân viên');
+        }
+      } catch (error) {
+        console.error('Lỗi khi gọi API:', error);
+      }
+    };
+  
+    fetchUserData();
+  }, []);
+
+
+
   return (
     <div className="app-container">
       <div className="header">
@@ -130,8 +159,15 @@ function DangKy() {
             className="user-info"
             onClick={() => setShowDropdown(!showDropdown)}
           >
-            <h2>{userData?.name || 'User'}</h2>
-            <span className="role">{userData?.role || 'Role'}</span>
+            {/* <h2>{userData?.name || 'User'}</h2>
+            <span className="role">{userData?.role || 'Role'}</span> */}
+
+
+            <h2>{userData?.name_user || 'User'}</h2>
+            <span className="role">{userData?.role_user || 'Role'}</span>
+
+
+
             {showDropdown && (
               <div className="user-dropdown">
                 <div className="user-dropdown-item">
@@ -154,7 +190,7 @@ function DangKy() {
       <div className="nav-tabs">
         <button 
           className="tab-button"
-          onClick={() => navigate('/bang-cong')}
+          onClick={() => navigate('/cham-cong')}
         >
           Bảng công
         </button>
@@ -180,7 +216,7 @@ function DangKy() {
           <button onClick={handleNextMonth} className="month-nav">→</button>
         </div>
 
-        <button className="save-button">
+        <button className="save-button" onClick>
           <span className="save-icon">📋</span> Lưu dữ liệu
         </button>
 

@@ -3,6 +3,7 @@ import { FaCalendarAlt } from 'react-icons/fa';
 import DatePicker from 'react-datepicker';
 import 'react-datepicker/dist/react-datepicker.css';
 import './PhanTichCong.css';
+import { useNavigate } from 'react-router-dom';
 
 function PhanTichCong() {
   const [selectedDate, setSelectedDate] = useState(new Date('2023/4/11'));
@@ -352,6 +353,19 @@ function PhanTichCong() {
           <button className="nav-btn">Thông báo</button>
           <button className="nav-btn">Report</button>
         </nav>
+
+        {/* <div className="user-icon-container" onClick={() => setShowLogout(!showLogout)}>
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png"
+              alt="avatar"
+              className="user-icon"
+            />
+            {showLogout && (
+              <button className="logout-btn" onClick={handleLogout}>
+                Đăng xuất
+              </button>
+            )}
+          </div> */}
       </header>
 
       <div className="sub-nav">

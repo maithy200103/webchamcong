@@ -1,4 +1,4 @@
-.admin-container {
+/* .admin-container {
   min-height: 100vh;
   background-color: #f5f5f5;
 }
@@ -79,18 +79,23 @@
 }
 
 .employee-list-container {
-  padding: 20px;
-  background-color: white;
-  margin: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  max-width: 600px; /* Giới hạn chiều rộng của bảng */
+ 
+
+  .employee-list-container {
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(100% - 40px); 
+  }
+  
 }
 
 .employee-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9em; /* Giảm kích thước chữ một chút */
+  font-size: 0.9em;
 }
 
 .employee-table th {
@@ -117,13 +122,514 @@
   background-color: #f8f9fa;
 }
 
-/* Thêm style mới cho cột */
+
 .employee-table th:first-child,
 .employee-table td:first-child {
-  width: 100px; /* Cột mã nhân viên */
+  width: 100px; 
 }
 
 .employee-table th:last-child,
 .employee-table td:last-child {
-  width: 120px; /* Cột chức vụ */
+  width: 120px; 
+}
+
+
+
+.user-icon-container {
+  position: relative;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: white;
+  color: #333;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 10;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.logout-btn:hover {
+  background-color: #f0f0f0;
+} */
+
+
+
+
+
+
+
+
+
+/* 
+
+
+
+
+
+
+
+.nhanvien-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.employee-list {
+  width: 30%;
+  background: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.employee-item {
+  cursor: pointer;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.employee-item:hover {
+  background-color: #e0e0e0;
+}
+
+.employee-details {
+  flex: 1;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+} */
+
+
+
+
+
+
+ /* .user-icon-container {
+  position: relative;
+}
+
+.user-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.admin-container {
+  font-family: Arial, sans-serif;
+}
+
+.admin-header {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.kfc-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-btn {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-btn.active {
+  background-color: #e4002b;
+}
+
+.user-icon-container {
+  position: relative;
+}
+
+.user-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.sub-nav {
+  background-color: #f4f4f4;
+  padding: 10px 20px;
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sub-nav-btn {
+  background-color: #ddd;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sub-nav-btn.active {
+  background-color: #e4002b;
+  color: white;
+}
+
+
+.employee-list {
+  width: 30%;
+  border-right: 1px solid #ccc;
+  padding-right: 20px;
+}
+
+.employee-item {
+  padding: 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.employee-item:hover {
+  background-color: #f0f0f0;
+}
+
+.employee-item.active {
+  background-color: #ececec;
+}
+
+
+.employee-detail {
+  width: 70%;
+  padding-left: 20px;
+}
+
+.employee-detail h3 {
+  margin-bottom: 10px;
+}
+
+.employee-detail p {
+  margin: 8px 0;
+}
+
+.employee-detail input {
+  width: 70%;
+  padding: 4px;
+  margin-left: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.save-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+} */
+
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0; /* Light gray background */
+}
+
+.admin-container {
+  width: 100%;  /* Full width for better responsiveness */
+  max-width: 1400px; /*Maximum width for very large screens*/
+  margin: 0 auto; /* Center the container */
+  background-color: #fff; /* White background */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+
+.admin-header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.kfc-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 1.2em;  /* Larger font size for the text */
+  font-weight: bold;  /* Make the text bold */
+}
+
+
+.main-nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 20px; /* Spacing between navigation items */
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #555;
+  }
+}
+
+
+.nav-link.active {
+  background-color: #555;
+  font-weight: bold;
+}
+
+.nav-btn {  /*Style for employee check-in button*/
+  background-color: #ffb300;
+  color: #333;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-left: 10px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #e6a000;  /* Darker shade for hover */
+  }
+}
+
+
+.user-icon-container {
+  position: relative;
+}
+
+.user-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #4287f5;
+  cursor: pointer;
+  border: 2px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  svg {
+    fill: #fff;
+  }
+}
+
+.logout-btn {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #fff;
+  color: #333;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8em;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+
+
+.sub-nav {
+  background-color: #f0f0f0;  /* Lighter background color */
+  padding: 10px 20px;
+  display: flex;
+  justify-content: flex-start; /* Align items to the left */
+  gap: 15px; /* Increased spacing between sub-nav buttons */
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.sub-nav-btn {
+  background-color: #ddd;
+  border: none;
+  padding: 8px 16px; /* Increased padding */
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;  /* Slightly larger font size */
+  transition: background-color 0.3s ease; /* Smooth transition for hover */
+
+  &:hover {
+    background-color: #ccc; /* Slightly darker on hover */
+  }
+}
+
+
+.sub-nav-btn.active {
+  background-color: #696d6f;
+  color: #333;
+  font-weight: bold;
+}
+
+
+.employee-container {
+  display: flex;  /* Use flexbox for layout */
+}
+
+.employee-list {
+  width: 30%;  /* Adjust width as needed */
+  border-right: 1px solid #ccc;
+  padding: 20px;
+  overflow-y: auto; /* Add scroll if content overflows */
+  max-height: 600px; /* Limit height for scroll */
+}
+
+.employee-item {
+  padding: 12px; /* Increased padding */
+  margin-bottom: 8px;  /* Increased margin */
+  cursor: pointer;
+  border-radius: 5px; /* Slightly more rounded corners */
+  transition: background-color 0.3s ease; /* Smooth transition */
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+.employee-item.active {
+  background-color: #e0e0e0;
+  font-weight: bold;  /* Emphasize active item */
+}
+
+
+.employee-detail {
+  width: 70%;  /* Adjust width as needed */
+  padding: 20px;
+  box-sizing: border-box; /* Include padding in width */
+}
+
+.employee-detail h3 {
+  margin-bottom: 15px; /* Increased bottom margin */
+  color: #333;
+}
+
+.employee-detail p {
+  margin: 10px 0;  /* Adjust margin as needed */
+  color: #555;
+}
+
+.employee-detail label {
+  display: inline-block;  /* Place labels next to inputs */
+  width: 30%; /* Set a fixed width for labels */
+  text-align: right; /* Align text to the right */
+  margin-right: 10px; /* Add some space between label and input */
+}
+
+.employee-detail input {
+  width: 60%;
+  padding: 8px;
+  margin-bottom: 15px; /*Increased bottom margin*/
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em; /* Ensure reasonable font size */
+  box-sizing: border-box; /* Include padding in width */
+}
+
+
+.save-btn {
+  margin-top: 20px;  /* Increased top margin */
+  padding: 10px 20px;  /* Increased padding */
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em; /* Increase font size */
+  transition: background-color 0.3s ease; /* Smooth transition */
+
+  &:hover {
+    background-color: #c40023;  /* Darker shade on hover */
+  }
 }
